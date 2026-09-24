@@ -42,5 +42,5 @@ No test framework or typecheck script exists. `pnpm check` is the only pre-commi
 - `pnpm dev` uses Turbopack — no webpack config. Dev server at `http://localhost:3000`.
 - Static export is **not possible** — next-intl middleware requires a server.
 - Deployed on Vercel. Push to `main` auto-deploys. Domain: `casamariapresentacion.com`.
-- Node 24.16.0 + pnpm 11.4.0 managed via `mise.toml` (`mise install`).
+- Node 24.16.0 + pnpm 11.25.0 managed via `mise.toml` (`mise install`).
 - `eslint.config.mjs` uses flat config (not `.eslintrc`).

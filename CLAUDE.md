@@ -19,7 +19,7 @@ pnpm format:write   # Auto-format
 pnpm check          # lint + format
 ```
 
-Node 24.13.1 and pnpm 10.29.2 are managed via `mise.toml`.
+Node 24.16.0 and pnpm 11.25.0 are managed via `mise.toml`.
 
 ## Architecture
 

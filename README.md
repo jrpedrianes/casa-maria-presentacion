@@ -15,7 +15,7 @@ Vacation rental website for Casa María Presentación in La Palma, Canary Island
 ## Getting Started
 
 ```bash
-mise install          # Node 24.13.1 + pnpm 10.29.2
+mise install          # Node 24.16.0 + pnpm 11.25.0
 pnpm install          # Install dependencies
 pnpm run dev          # http://localhost:3000
 ```
