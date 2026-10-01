@@ -4,7 +4,7 @@
 
 🕚 Recuerda: la hora de salida es antes de las #ora_check_out.
 
-Antes de irte, no olvides las instrucciones de salida (cerrar la casa y dejar la llave en la caja de llaves):
+Antes de irte, no olvides leer las instrucciones de salida:
 
 🔑 #link_checkout_instructions
 

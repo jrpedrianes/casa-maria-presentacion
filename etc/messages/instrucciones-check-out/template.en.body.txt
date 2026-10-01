@@ -4,7 +4,7 @@
 
 🕚 Remember: check-out time is before #ora_check_out.
 
-Before you leave, don't forget the checkout instructions (locking up the house and leaving the key in the lockbox):
+Before you leave, don't forget to read the checkout instructions:
 
 🔑 #link_checkout_instructions
 
