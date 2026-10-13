@@ -7,3 +7,6 @@ dist
 package-lock.json
 yarn.lock
 pnpm-lock.yaml
+
+# Email/instruction templates pasted into the PMS editor: newlines become <p>
+etc/**/*.html
